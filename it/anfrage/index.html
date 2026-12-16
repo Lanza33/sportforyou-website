@@ -1641,7 +1641,21 @@ shop@sportforyou.net</a></div>
   <span class="sfy-kicker">Gratis e senza impegno</span>
   <h1 class="h1">La tua richiesta</h1>
   <p class="sfy-req__intro">Componi la tua lista di articoli e inviaci la richiesta. Entro 24 ore lavorative ricevi via e-mail un preventivo con spedizione inclusa. Si ordina solo dopo la tua conferma.</p>
-  <div class="sfy-req__grid">
+  <div class="sfy-req__stack">
+    <div class="sfy-card sfy-req__contact">
+      <h2 class="h3">I tuoi dati</h2>
+      <div class="sfy-form__grid sfy-req__fields">
+        <div class="field"><input form="sfy-req-form" class="field__input" id="r-name" name="name" autocomplete="name" placeholder="Nome e cognome" required><label class="field__label" for="r-name">Nome e cognome *</label></div>
+        <div class="field"><input form="sfy-req-form" class="field__input" id="r-email" type="email" name="email" autocomplete="email" placeholder="E-mail" required><label class="field__label" for="r-email">E-mail *</label></div>
+        <div class="field"><input form="sfy-req-form" class="field__input" id="r-org" name="Firma / Verein" autocomplete="organization" placeholder="Azienda / Circolo"><label class="field__label" for="r-org">Azienda / Circolo</label></div>
+        <div class="field"><input form="sfy-req-form" class="field__input" id="r-phone" type="tel" name="Telefon" autocomplete="tel" placeholder="Telefono"><label class="field__label" for="r-phone">Telefono</label></div>
+        <div class="field sfy-form__full"><input form="sfy-req-form" class="field__input" id="r-addr" name="Lieferadresse" autocomplete="street-address" placeholder="Indirizzo di consegna (via, CAP, città, paese)"><label class="field__label" for="r-addr">Indirizzo di consegna (via, CAP, città, paese)</label></div>
+      </div>
+      <fieldset class="sfy-req__ship"><legend>Consegna</legend>
+        <label><input form="sfy-req-form" type="radio" name="Lieferung" value="Versand" checked> Spedizione al mio indirizzo</label>
+        <label><input form="sfy-req-form" type="radio" name="Lieferung" value="Selbstabholung in Bozen"> Ritiro a Bolzano</label>
+      </fieldset>
+    </div>
     <div class="sfy-req__list sfy-card">
       <div class="sfy-req__head"><h2 class="h3">I tuoi articoli</h2><span class="sfy-req__n" data-sfy-req-n hidden></span></div>
       <div data-sfy-req-list></div>
@@ -1652,20 +1666,8 @@ shop@sportforyou.net</a></div>
       <div class="sfy-req__sum" data-sfy-req-sum hidden><span>Totale prezzi indicativi</span><strong data-sfy-req-total></strong></div>
       <p class="sfy-req__note">I prezzi indicativi non sono vincolanti, IVA 22 % inclusa, spedizione esclusa. Spedizione in base a peso e luogo di consegna – indicata nel preventivo.</p>
     </div>
-    <form class="sfy-form sfy-card" data-sfy-form="anfrage" novalidate>
-      <h2 class="h3">I tuoi dati</h2>
+    <form id="sfy-req-form" class="sfy-form sfy-card" data-sfy-form="anfrage" novalidate>
       <input type="hidden" name="Betreff" value="Anfrage über die Website">
-      <div class="sfy-form__grid">
-        <div class="field"><input class="field__input" id="r-name" name="name" autocomplete="name" placeholder="Nome e cognome" required><label class="field__label" for="r-name">Nome e cognome *</label></div>
-        <div class="field"><input class="field__input" id="r-email" type="email" name="email" autocomplete="email" placeholder="E-mail" required><label class="field__label" for="r-email">E-mail *</label></div>
-        <div class="field"><input class="field__input" id="r-org" name="Firma / Verein" autocomplete="organization" placeholder="Azienda / Circolo"><label class="field__label" for="r-org">Azienda / Circolo</label></div>
-        <div class="field"><input class="field__input" id="r-phone" type="tel" name="Telefon" autocomplete="tel" placeholder="Telefono"><label class="field__label" for="r-phone">Telefono</label></div>
-        <div class="field sfy-form__full"><input class="field__input" id="r-addr" name="Lieferadresse" autocomplete="street-address" placeholder="Indirizzo di consegna (via, CAP, città, paese)"><label class="field__label" for="r-addr">Indirizzo di consegna (via, CAP, città, paese)</label></div>
-      </div>
-      <fieldset class="sfy-req__ship"><legend>Consegna</legend>
-        <label><input type="radio" name="Lieferung" value="Versand" checked> Spedizione al mio indirizzo</label>
-        <label><input type="radio" name="Lieferung" value="Selbstabholung in Bozen"> Ritiro a Bolzano</label>
-      </fieldset>
       <div class="field"><textarea class="text-area field__input" id="r-msg" name="Nachricht" rows="4" placeholder="Messaggio"></textarea><label class="form__label field__label" for="r-msg">Messaggio (es. misure del campo, data desiderata)</label></div>
       <label class="sfy-check"><input type="checkbox" name="Datenschutz-Einwilligung" value="Ja" required>
         <span>Ho letto l’<a href="/it/policies/privacy-policy/" target="_blank">informativa sulla privacy</a> e acconsento al trattamento dei miei dati per gestire la richiesta. *</span></label>

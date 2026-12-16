@@ -42,15 +42,15 @@
 .sfy-related { padding-bottom: 4.8rem; }
 
 /* Anfrageliste */
-.sfy-req { padding-top: 1.6rem; padding-bottom: 5.6rem; }
+.sfy-req { padding-top: 1.6rem; padding-bottom: 5.6rem; width: 100%; }
 .sfy-req > .h1 { margin: .6rem 0 1rem; }
 .sfy-req__intro { max-width: 78rem; margin: 0; color: rgba(var(--color-foreground), .8); }
-.sfy-req__grid { display: grid; gap: 2.4rem; grid-template-columns: 1fr; margin-top: 3.2rem; align-items: start; }
-.sfy-req__grid > .sfy-card { margin: 0; }
-.sfy-req__grid .h3 { margin: 0 0 1.6rem; }
+/* Reihenfolge: Kontaktdaten oben, Produkte volle Breite, unten Nachricht + Absenden */
+.sfy-req__stack { display: grid; gap: 2.4rem; grid-template-columns: minmax(0, 1fr); margin-top: 3.2rem; }
+.sfy-req__stack > .sfy-card { margin: 0; }
+.sfy-req__stack .h3 { margin: 0 0 1.6rem; }
 @media (min-width: 990px) {
-  .sfy-req__grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 3.2rem; }
-  .sfy-req__list { position: sticky; top: 11rem; }
+  .sfy-req__fields { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 /* Kopf mit Zähler */
 .sfy-req__head { display: flex; align-items: baseline; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; margin-bottom: 1.6rem; }
