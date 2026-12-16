@@ -1,0 +1,176 @@
+/* SportForYou – Anfrage-Shop (Ergänzungen zu base.css + sfy.css) */
+.sfy-coll-head { padding-top: 2.4rem; padding-bottom: 1.2rem; }
+.sfy-coll-head .h1 { margin: 0 0 .8rem; }
+.sfy-coll-count { color: var(--sfy-muted); font-size: 1.4rem; margin: .4rem 0 0; }
+.sfy-coll-grid, [data-sfy-search-grid], [data-sfy-vendor-grid] { padding-bottom: 4rem; }
+.sfy-req-chips { display: block !important; margin-bottom: 2rem; }
+.sfy-req-chips .sfy-chips { flex-wrap: wrap; overflow: visible; }
+.sfy-crumbs { padding-top: 1.6rem; }
+
+/* Karten: Anfrage-Button immer sichtbar */
+.product-card-wrapper .quick-add { position: relative; z-index: 2; margin: 0 1.2rem 1.2rem; opacity: 1 !important; transform: none !important; }
+.product-card-wrapper .card__content .sfy-stock { font-size: 1.25rem; margin: .4rem 0 0; color: var(--sfy-green); }
+.product-card-wrapper .quick-add__submit { min-height: 4rem; font-size: 1.35rem; }
+
+/* Produktseite */
+.sfy-pdp { display: grid; gap: 3.2rem; grid-template-columns: 1fr; padding-top: 1.6rem; padding-bottom: 3.2rem; }
+@media (min-width: 990px) { .sfy-pdp { grid-template-columns: 1.1fr 1fr; gap: 5.6rem; } }
+.sfy-pdp__main { background: #fff; border: 1px solid var(--sfy-line); border-radius: var(--sfy-r); overflow: hidden; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; }
+.sfy-pdp__main img { width: 100%; height: 100%; object-fit: contain; }
+.sfy-pdp__thumbs { display: flex; gap: .8rem; margin-top: 1.2rem; flex-wrap: wrap; }
+.sfy-pdp__thumbs button { width: 7.2rem; height: 7.2rem; padding: .3rem; border: 1px solid var(--sfy-line); border-radius: var(--sfy-r-sm); background: #fff; cursor: pointer; }
+.sfy-pdp__thumbs button.is-on, .sfy-pdp__thumbs button:hover { border-color: var(--sfy-green); }
+.sfy-pdp__thumbs img { width: 100%; height: 100%; object-fit: contain; }
+.sfy-pdp__info { display: flex; flex-direction: column; gap: 1.2rem; }
+.sfy-pdp__title { margin: 0; line-height: 1.2; }
+.sfy-pdp__price { font-size: 2.6rem; font-weight: 700; color: var(--sfy-green); margin: .4rem 0 0; }
+.sfy-pdp__pnote { font-size: 1.3rem; color: var(--sfy-muted); margin: 0; }
+.sfy-stock { margin: 0; color: var(--sfy-green); font-weight: 600; }
+.sfy-stock--lock { color: rgb(200, 110, 30); }
+.sfy-pdp__var { margin: .4rem 0; }
+.sfy-pdp__buy { display: flex; gap: 1rem; align-items: stretch; margin-top: .8rem; }
+.sfy-pdp__buy .button { flex: 1; }
+.sfy-qty { display: inline-flex; align-items: center; border: 1px solid var(--sfy-line); border-radius: 99rem; background: #fff; overflow: hidden; }
+.sfy-qty button { width: 4rem; height: 4.4rem; border: 0; background: none; font-size: 1.8rem; cursor: pointer; color: var(--sfy-ink); }
+.sfy-qty input { width: 4.6rem; border: 0; text-align: center; font: inherit; -moz-appearance: textfield; background: none; }
+.sfy-qty input::-webkit-inner-spin-button { -webkit-appearance: none; }
+.sfy-pdp__usp { list-style: none; padding: 0; margin: .8rem 0 0; font-size: 1.4rem; }
+.sfy-pdp__usp li { padding-left: 2.4rem; position: relative; margin: .4rem 0; }
+.sfy-pdp__usp li::before { content: '✓'; position: absolute; left: 0; color: var(--sfy-green); font-weight: 700; }
+.sfy-pdp__sku { font-size: 1.3rem; color: var(--sfy-muted); margin: 0; }
+.sfy-pdp__desc { padding-bottom: 3.2rem; max-width: 90rem; }
+.sfy-related { padding-bottom: 4.8rem; }
+
+/* Anfrageliste */
+.sfy-req { padding-top: 1.6rem; padding-bottom: 5.6rem; }
+.sfy-req > .h1 { margin: .6rem 0 1rem; }
+.sfy-req__intro { max-width: 78rem; margin: 0; color: rgba(var(--color-foreground), .8); }
+.sfy-req__grid { display: grid; gap: 2.4rem; grid-template-columns: 1fr; margin-top: 3.2rem; align-items: start; }
+.sfy-req__grid > .sfy-card { margin: 0; }
+.sfy-req__grid .h3 { margin: 0 0 1.6rem; }
+@media (min-width: 990px) {
+  .sfy-req__grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 3.2rem; }
+  .sfy-req__list { position: sticky; top: 11rem; }
+}
+/* Kopf mit Zähler */
+.sfy-req__head { display: flex; align-items: baseline; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; margin-bottom: 1.6rem; }
+.sfy-req__head .h3 { margin: 0 !important; }
+.sfy-req__n { font-size: 1.3rem; font-weight: 600; color: var(--sfy-green); background: var(--sfy-mint); padding: .4rem 1.2rem; border-radius: 99rem; }
+
+/* Grundlayout einer Position */
+.sfy-req__it { position: relative; display: grid; grid-template-columns: 9.6rem minmax(0, 1fr); grid-template-areas: "img txt" "img r"; column-gap: 1.6rem; row-gap: 1.2rem;
+  padding: 1.6rem 4.4rem 1.6rem 1.6rem; margin-bottom: 1.2rem; background: #fff; border: 1px solid var(--sfy-line); border-radius: var(--sfy-r);
+  transition: box-shadow .2s, border-color .2s, opacity .28s, transform .28s, height .28s, margin .28s, padding .28s; overflow: hidden; }
+.sfy-req__it:hover { border-color: rgba(0, 55, 35, .25); box-shadow: 0 .6rem 2rem rgba(0, 36, 23, .07); }
+.sfy-req__it.is-out { opacity: 0; transform: translateX(2rem); height: 0 !important; padding-top: 0; padding-bottom: 0; margin-bottom: 0; border-width: 0; }
+.sfy-req__img { grid-area: img; display: block; }
+.sfy-req__img img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; border-radius: var(--sfy-r-sm); }
+.sfy-req__txt { grid-area: txt; display: flex; flex-direction: column; gap: .3rem; min-width: 0; }
+.sfy-req__txt small { color: var(--sfy-muted); text-transform: uppercase; letter-spacing: .08em; font-size: 1.1rem; font-weight: 600; }
+.sfy-req__ttl { color: var(--sfy-ink); font-weight: 700; text-decoration: none; font-size: 1.5rem; line-height: 1.35; }
+.sfy-req__ttl:hover { text-decoration: underline; text-underline-offset: .3rem; }
+.sfy-req__meta { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; align-items: center; font-size: 1.25rem; color: var(--sfy-muted); }
+.sfy-req__var { background: var(--sfy-mint); color: var(--sfy-green); font-weight: 600; padding: .2rem 1rem; border-radius: 99rem; }
+.sfy-req__r { grid-area: r; display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
+.sfy-req__r .sfy-qty button { height: 3.6rem; width: 3.6rem; transition: background .15s; }
+.sfy-req__r .sfy-qty button:hover { background: var(--sfy-mint); }
+.sfy-req__r .sfy-qty input { width: 4rem; }
+.sfy-req__prw { margin-left: auto; display: flex; flex-direction: column; align-items: flex-end; line-height: 1.25; }
+.sfy-req__pr { font-weight: 800; font-size: 1.6rem; color: var(--sfy-ink); }
+.sfy-req__pr.is-bump { animation: sfyBump .35s ease; }
+@keyframes sfyBump { 40% { transform: scale(1.08); color: var(--sfy-green); } }
+.sfy-req__each { font-size: 1.15rem; color: var(--sfy-muted); }
+.sfy-req__each:empty { display: none; }
+.sfy-req__rm { position: absolute; top: 1rem; right: 1rem; width: 3.2rem; height: 3.2rem; display: grid; place-items: center; border: 0; border-radius: 50%;
+  background: none; color: var(--sfy-muted); cursor: pointer; transition: background .15s, color .15s; }
+.sfy-req__rm:hover { background: #fdecea; color: var(--sfy-sale); }
+
+/* 1 Produkt: große Karte */
+.sfy-req__list { container: sfyreq / inline-size; }
+.is-one .sfy-req__it { grid-template-columns: 1fr; grid-template-areas: "img" "txt" "r"; padding: 2rem; row-gap: 1.6rem; background: linear-gradient(180deg, var(--sfy-mint) 0, #fff 22rem); }
+.is-one .sfy-req__img { max-width: 26rem; width: 100%; margin: 0 auto; }
+.is-one .sfy-req__img img { background: transparent; mix-blend-mode: multiply; }
+.is-one .sfy-req__ttl { font-size: 1.9rem; }
+.is-one .sfy-req__r { padding-top: 1.6rem; border-top: 1px solid var(--sfy-line); }
+.is-one .sfy-req__r .sfy-qty button { height: 4.4rem; width: 4.4rem; font-size: 2rem; }
+.is-one .sfy-req__r .sfy-qty input { width: 5rem; font-size: 1.7rem; }
+.is-one .sfy-req__pr { font-size: 2.2rem; }
+@container sfyreq (min-width: 620px) {
+  .is-one .sfy-req__it { grid-template-columns: 22rem minmax(0, 1fr); grid-template-areas: "img txt" "img r"; align-items: center; padding: 2.4rem 5.2rem 2.4rem 2.4rem; background: linear-gradient(90deg, var(--sfy-mint) 0, #fff 26rem); }
+  .is-one .sfy-req__img { max-width: none; }
+}
+
+/* 4+ Produkte: kompakte Liste */
+.is-many .sfy-req__it { grid-template-columns: 5.6rem minmax(0, 1fr) auto; grid-template-areas: "img txt r"; align-items: center; padding: 1rem 4.4rem 1rem 1rem; margin-bottom: .8rem; row-gap: .6rem; border-radius: var(--sfy-r-sm); }
+.is-many .sfy-req__ttl { font-size: 1.35rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.is-many .sfy-req__txt small { font-size: 1rem; }
+.is-many .sfy-req__meta { font-size: 1.15rem; }
+.is-many .sfy-req__r { flex-wrap: nowrap; gap: 1rem; }
+.is-many .sfy-req__r .sfy-qty button { height: 3rem; width: 3rem; font-size: 1.6rem; }
+.is-many .sfy-req__r .sfy-qty input { width: 3.4rem; font-size: 1.35rem; }
+.is-many .sfy-req__prw { min-width: 8.4rem; }
+.is-many .sfy-req__pr { font-size: 1.45rem; }
+.is-many .sfy-req__rm { top: 50%; transform: translateY(-50%); }
+@media (max-width: 749px) {
+  .is-many .sfy-req__it { grid-template-columns: 5.6rem minmax(0, 1fr); grid-template-areas: "img txt" "img r"; }
+  .sfy-req__it { grid-template-columns: 7.2rem minmax(0, 1fr); }
+  .is-one .sfy-req__it { grid-template-columns: 1fr; }
+}
+
+/* Werkzeuge unter der Liste */
+.sfy-req__tools { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; flex-wrap: wrap; margin-top: .4rem; }
+.sfy-req__addmore { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; gap: .8rem; padding: 1.2rem 1.6rem; border: 1.5px dashed rgba(0, 55, 35, .3);
+  border-radius: var(--sfy-r); color: var(--sfy-green); font-weight: 600; text-decoration: none; transition: background .15s, border-color .15s; }
+.sfy-req__addmore:hover { background: var(--sfy-mint); border-color: var(--sfy-green); }
+.sfy-req__clear { border: 0; background: none; color: var(--sfy-muted); text-decoration: underline; text-underline-offset: .3rem; cursor: pointer; font-size: 1.3rem; padding: .8rem; }
+.sfy-req__clear:hover { color: var(--sfy-sale); }
+.sfy-req__undo { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.6rem; margin-bottom: 1.2rem; border-radius: var(--sfy-r-sm);
+  background: var(--sfy-green); color: #fff; font-size: 1.35rem; animation: sfyIn .25s ease; }
+.sfy-req__undo button { border: 0; background: none; color: var(--sfy-lime); font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: .3rem; }
+@keyframes sfyIn { from { opacity: 0; transform: translateY(-.6rem); } }
+
+/* Leere Liste */
+.sfy-req__empty { text-align: center; padding: 2.4rem 1.6rem 1.6rem; display: flex; flex-direction: column; align-items: center; gap: 1.2rem; }
+.sfy-req__empty[hidden] { display: none; }
+.sfy-req__empty p { margin: 0; color: var(--sfy-muted); max-width: 36rem; }
+.sfy-req__empty-ic { width: 7.2rem; height: 7.2rem; border-radius: 50%; display: grid; place-items: center; background: var(--sfy-mint); color: var(--sfy-green); }
+.is-empty .sfy-req__note, .is-empty .sfy-req__sum { display: none; }
+
+.sfy-req__sum { display: flex; justify-content: space-between; align-items: baseline; padding: 1.6rem 0 .4rem; margin-top: 1.2rem; border-top: 2px solid var(--sfy-ink); font-size: 1.7rem; }
+.sfy-req__sum strong { font-size: 2.2rem; }
+.sfy-req__note { font-size: 1.25rem; color: var(--sfy-muted); }
+.sfy-req__ship { border: 0; padding: 0; margin: 1.2rem 0; display: flex; gap: 2rem; flex-wrap: wrap; }
+.sfy-req__ship legend { font-weight: 600; margin-bottom: .6rem; }
+.sfy-req__ship label { display: flex; gap: .6rem; align-items: center; }
+.sfy-hp { position: absolute !important; left: -9999px !important; opacity: 0; }
+.sfy-form__msg { margin: 1.2rem 0 0; padding: 1.2rem 1.6rem; border-radius: var(--sfy-r-sm); }
+.sfy-form__msg.is-ok { background: var(--sfy-mint); color: var(--sfy-green); }
+.sfy-form__msg.is-err { background: #fdecea; color: var(--sfy-sale); }
+.sfy-req-teaser { padding-bottom: 5.6rem; }
+.sfy-req-teaser .sfy-card { padding: 2.4rem; }
+.sfy-req-teaser ol { padding-left: 2rem; line-height: 1.8; }
+.sfy-req-toast { position: fixed; left: 50%; bottom: calc(2rem + var(--sfy-bnav-h, 0px)); transform: translate(-50%, 2rem); background: var(--sfy-green); color: #fff; padding: 1.2rem 2rem; border-radius: 99rem; box-shadow: var(--sfy-shadow); opacity: 0; pointer-events: none; transition: .25s; z-index: 1000; font-size: 1.5rem; }
+.sfy-req-toast.on { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+.sfy-req-toast a { color: var(--sfy-lime); margin-left: .6rem; }
+.sfy-search-form { max-width: 60rem; margin-top: 1.2rem; }
+
+/* Rechtstexte */
+.shopify-policy__container { max-width: 80rem; margin: 0 auto; padding: 3.2rem 2rem 5.6rem; }
+.shopify-policy__title h1 { margin-top: 0; }
+
+/* Zähler am Anfrage-Icon: Dawn setzt Spans im Header-Icon auf volle Höhe */
+.header__icon .sfy-hcount { height: 1.8rem; min-width: 1.8rem; width: auto; top: .8rem; right: .1rem; }
+.header__icon .sfy-hcount:empty { display: none; }
+
+/* Richtpreis-Hinweis über dem Preis */
+.sfy-pdp__rrp { margin: 1rem 0 0; font-size: 1.2rem; letter-spacing: .06em; text-transform: uppercase; color: rgba(var(--color-foreground), .65); }
+.sfy-pdp__rrp + .sfy-pdp__price { margin-top: .2rem; }
+
+/* Sprachwahl im mobilen Menü */
+.sfy-lang-m { display: flex; gap: 1.6rem; padding: 1.2rem 0; }
+.sfy-lang-m a { color: rgb(var(--color-foreground)); text-decoration: none; font-size: 1.5rem; }
+.sfy-lang-m a[aria-current] { font-weight: 700; text-decoration: underline; text-underline-offset: .3rem; }
+
+/* Kollektion: Seitenblättern (im Browser erzeugt) */
+.sfy-pager .pagination-wrapper { margin-top: 4rem; }
+#product-grid > li[hidden] { display: none !important; }
