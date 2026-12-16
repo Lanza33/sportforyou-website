@@ -207,3 +207,22 @@
   .sfy-req__stack .sfy-form__ctas { flex-direction: column; }
   .sfy-req__stack .sfy-form__ctas .button { width: 100%; }
 }
+
+/* Footer: MwSt.-Nr. auf dem Handy in eigener Zeile, ohne Trennstrich */
+@media (max-width: 749px) {
+  .sfy-ftr__vat { display: block; margin-top: .4rem; }
+  .sfy-ftr__vat > i { display: none; }
+}
+
+/* Handy: Produkttitel ohne automatische Silbentrennung, Tabellen mit lesbarer Lieferzeit */
+@media (max-width: 749px) {
+  .card__content .card__information .card__heading,
+  .collection .slider--desktop.grid--5-col-desktop .card__content .card__information .card__heading { hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; letter-spacing: 0; }
+  .rte table td:last-child, .rte table th:last-child, .page-width table td:last-child, .page-width table th:last-child { white-space: nowrap; }
+  .page-width table td, .page-width table th { padding: 1rem .8rem; }
+}
+
+/* Handy: „Das könnte dich auch interessieren“ – breitere Karten, nächste lugt hervor */
+@media (max-width: 749px) {
+  .sfy-relcat__row { grid-auto-columns: 62%; }
+}
