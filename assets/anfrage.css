@@ -49,7 +49,8 @@
 .sfy-req__stack { display: grid; gap: 2.4rem; grid-template-columns: minmax(0, 1fr); margin-top: 3.2rem; }
 .sfy-req__stack > .sfy-card { margin: 0; }
 .sfy-req__stack .h3 { margin: 0 0 1.6rem; }
-.sfy-req__fields { row-gap: 1.4rem; }
+.sfy-req__fields { row-gap: 2rem; }
+.sfy-req__contact .sfy-req__ship { margin-top: 2.4rem; }
 .sfy-req__fields .field { margin: 0; }
 .sfy-req__contact .sfy-req__ship { margin-bottom: 0; }
 .sfy-req__ship legend { padding: 0; }
@@ -182,3 +183,27 @@
 /* Kollektion: Seitenblättern (im Browser erzeugt) */
 .sfy-pager .pagination-wrapper { margin-top: 4rem; }
 #product-grid > li[hidden] { display: none !important; }
+
+/* Handy: mehr Platz für die Inhalte, saubere Zeilen */
+.sfy-req__fields .field__label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: calc(100% - 3rem); }
+.sfy-req__sum strong { white-space: nowrap; }
+@media (max-width: 749px) {
+  .sfy-req { padding-bottom: 4rem; }
+  .sfy-req__stack { gap: 1.6rem; margin-top: 2.4rem; }
+  .sfy-req__stack > .sfy-card { padding: 2rem 1.6rem; }
+  .sfy-req__fields { row-gap: 1.2rem; }
+  .sfy-req__contact .sfy-req__ship { margin-top: 2rem; flex-direction: column; gap: 1rem; }
+  /* Positionen: Bild links, Text rechts, Menge + Preis in einer Zeile darunter */
+  .sfy-req__it, .is-many .sfy-req__it { grid-template-columns: 6.4rem minmax(0, 1fr); grid-template-areas: "img txt" "r r";
+    column-gap: 1.2rem; row-gap: 1.2rem; padding: 1.2rem 4rem 1.2rem 1.2rem; align-items: start; }
+  .sfy-req__ttl, .is-many .sfy-req__ttl { font-size: 1.35rem; line-height: 1.3; }
+  .sfy-req__r, .is-many .sfy-req__r { flex-wrap: nowrap; justify-content: space-between; padding-top: 1rem; border-top: 1px solid var(--sfy-line); }
+  .sfy-req__rm, .is-many .sfy-req__rm { top: .6rem; right: .6rem; transform: none; }
+  .sfy-req__pr, .is-many .sfy-req__pr { font-size: 1.6rem; white-space: nowrap; }
+  .is-one .sfy-req__it { grid-template-areas: "img" "txt" "r"; grid-template-columns: 1fr; padding: 1.6rem; }
+  .sfy-req__sum { font-size: 1.5rem; gap: 1.2rem; }
+  .sfy-req__sum strong { font-size: 2rem; }
+  .sfy-req__note { margin-bottom: 0; }
+  .sfy-req__stack .sfy-form__ctas { flex-direction: column; }
+  .sfy-req__stack .sfy-form__ctas .button { width: 100%; }
+}
