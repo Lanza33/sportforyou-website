@@ -49,6 +49,14 @@
 .sfy-req__stack { display: grid; gap: 2.4rem; grid-template-columns: minmax(0, 1fr); margin-top: 3.2rem; }
 .sfy-req__stack > .sfy-card { margin: 0; }
 .sfy-req__stack .h3 { margin: 0 0 1.6rem; }
+.sfy-req__fields { row-gap: 1.4rem; }
+.sfy-req__fields .field { margin: 0; }
+.sfy-req__contact .sfy-req__ship { margin-bottom: 0; }
+.sfy-req__ship legend { padding: 0; }
+.sfy-req__ship input[type=radio] { margin: 0; }
+@media (min-width: 750px) {
+  .sfy-req.page-width { padding-left: 5rem; padding-right: 5rem; }   /* bündig mit Logo und Symbolen im Kopf */
+}
 @media (min-width: 990px) {
   .sfy-req__fields { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
