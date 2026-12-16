@@ -226,3 +226,16 @@
 @media (max-width: 749px) {
   .sfy-relcat__row { grid-auto-columns: 62%; }
 }
+
+/* Platz-Berater auf dem Handy: Menge und Preis in eigener Zeile unter dem Titel */
+@media (max-width: 749px) {
+  .sfy-pb .sfy-card { padding: 2rem 1.6rem; }
+  .sfy-pb .sfy-pb__it { grid-template-columns: auto 48px minmax(0, 1fr); grid-template-areas: "cb img txt" ". . r"; column-gap: 1rem; row-gap: .6rem; }
+  .sfy-pb .sfy-pb__it > input[type=checkbox] { grid-area: cb; }
+  .sfy-pb .sfy-pb__it > img { grid-area: img; width: 48px; height: 48px; }
+  .sfy-pb .sfy-pb__it > div:not(.sfy-pb__r) { grid-area: txt; }
+  .sfy-pb .sfy-pb__it a { font-size: 1.35rem; }
+  .sfy-pb .sfy-pb__r { grid-area: r; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .sfy-pb .sfy-pb__pr { margin: 0; }
+  .sfy-pb .sfy-pb__ctas .button { width: 100%; }
+}
