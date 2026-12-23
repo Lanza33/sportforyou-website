@@ -909,7 +909,8 @@ body { line-height: 1.55; }
 @media (min-width: 990px) { .sfy-sec.sfy-brands { margin-top: 5.6rem; margin-bottom: 5.6rem; } }
 .collection__title.title-wrapper { margin-bottom: 2.4rem; }
 .sfy-brand { width: 17rem; min-width: 17rem; height: 9rem; padding: 1.4rem; border-radius: var(--sfy-r, 1.6rem); }
-.sfy-brand img { max-height: 100%; max-width: 100%; object-fit: contain; opacity: 0.75; }
+.sfy-brand { padding: 1.2rem; font-size: 2.4rem; }
+.sfy-brand img { width: auto; height: auto; max-height: 5.6rem; max-width: 100%; object-fit: contain; opacity: 0.85; }
 .sfy-trust__list > li { min-height: 4.8rem; }
 .sfy-trust__list strong { font-size: 1.5rem; display: block; }
 @media (min-width: 990px) {
